@@ -19,11 +19,10 @@ def Read(File_Name):
                     else:
                         if word != "End":
                             data.append(curr_line)
+                            break
                         else:
                             Dictionar[aux] = []
-                            print("TEst", data)
                             for x in data:
-                                print(" -> " , x)
                                 Dictionar[aux].append(x)
                             aux = None
                             data.clear()
