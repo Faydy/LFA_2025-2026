@@ -1,0 +1,19 @@
+//
+//
+Sigma
+0
+1
+End
+
+States //TEST
+q0
+q1
+End
+
+Finals
+q1
+End
+
+Trans
+q0, 0, q1
+End
