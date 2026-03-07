@@ -12,9 +12,9 @@ Acest repository conține proiectele și scripturile dezvoltate pentru laboratoa
 
 \* \*\*`lab 1/`\*\* - Parsare fișiere de configurare pentru Automate
 
-&nbsp; \* `Lab1.py`
+&nbsp; \* `main.py`
 
-&nbsp; \* `program.fady`
+&nbsp; \* `program.lfa`
 
 
 
@@ -44,39 +44,29 @@ Acest prim proiect este un utilitar scris în Python conceput pentru a citi și 
 
 
 
-\*\*Formatul fișierului de intrare (`program.fady`):\*\*
+\*\*Formatul fișierului de intrare (`program.lfa`):\*\*
 
 
 
 ```text
-
+//
+//
 Sigma
-
 0
-
 1
-
 End
 
-
-
-States
-
+States //TEST
 q0
-
 q1
-
-q2
-
 End
 
+Finals
+q1
+End
 
-
-Transitions
-
-q0 0 q1
-
-q1 1 q2
-
+Trans
+q0, 0, q1
+q1, 1, q4
 End
 
