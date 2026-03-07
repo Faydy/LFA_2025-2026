@@ -1,5 +1,5 @@
-# clasa fady
-class fady:
+# clasa AutomatonParser
+class AutomatonParser:
     # constructor de parametru numele fisierului
     def __init__(self, file_name):
         self.__filename = file_name
@@ -51,7 +51,7 @@ class fady:
         else:
             print(self.__dictionar[Section_Name])
 # exemplu:
-s = fady("program.fady")
+s = AutomatonParser("program.lfa")
 s.Read()
 s.print_SECTION("Sigma")
 s.print_all()
