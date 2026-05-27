@@ -1,0 +1,24 @@
+// NFA care accepta siruri peste {a, b} care se termina cu "ab"
+// Foloseste tranzitii nedeterministe
+
+Sigma
+a
+b
+End
+
+States
+q0
+q1
+q2
+End
+
+Finals
+q2
+End
+
+Trans
+q0, a, q0
+q0, b, q0
+q0, a, q1
+q1, b, q2
+End

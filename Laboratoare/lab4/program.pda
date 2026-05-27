@@ -1,0 +1,34 @@
+// PDA pentru limbajul a^n b^n (n >= 1)
+// Accepta siruri de forma: ab, aabb, aaabbb, ...
+
+Sigma
+a
+b
+End
+
+StackSigma
+A
+Z
+End
+
+States
+q0
+q1
+q2
+End
+
+Finals
+q2
+End
+
+Trans
+// Citeste 'a': pune A pe stiva
+q0, a, Z, q0, AZ
+q0, a, A, q0, AA
+// Tranzitie nedeterminista: incepe sa citeasca 'b'
+q0, eps, A, q1, A
+// Citeste 'b': scoate A din stiva
+q1, b, A, q1, eps
+// Stiva goala (doar Z): accepta
+q1, eps, Z, q2, Z
+End

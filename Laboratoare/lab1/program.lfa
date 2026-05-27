@@ -1,20 +1,27 @@
-//
-//
+// DFA care accepta siruri binare ce contin cel putin un 0 urmat de un 1
+// Alfabet: {0, 1}
+// Stari: q0 (initiala), q1 (vazut 0), q2 (acceptare - vazut 01)
+
 Sigma
 0
 1
 End
 
-States //TEST
+States
 q0
 q1
+q2
 End
 
 Finals
-q1
+q2
 End
 
 Trans
 q0, 0, q1
-q1, 1, q4
+q0, 1, q0
+q1, 0, q1
+q1, 1, q2
+q2, 0, q2
+q2, 1, q2
 End
